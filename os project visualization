@@ -1,0 +1,13 @@
+# Adaptive Round Robin Simulation Results
+
+I have successfully run your modified project and generated the Matplotlib visualizations! Here are the simulation results for your Adaptive Round Robin scheduler running on a Mixed workload:
+
+````carousel
+![Metrics Comparison Dashboard](C:/Users/shubh/.gemini/antigravity/brain/9190d3b0-c3bb-4f73-a5e5-fe4adf20020d/metrics.png)
+<!-- slide -->
+![Adaptive Gantt Chart Timeline](C:/Users/shubh/.gemini/antigravity/brain/9190d3b0-c3bb-4f73-a5e5-fe4adf20020d/gantt.png)
+````
+
+> [!NOTE] 
+> - The **Metrics Dashboard** displays that the Adaptive Scheduler generally creates a balance. Classic Small Q performs well on waiting time but very poorly on context switches. Classic Large Q has fewer context switches but suffers from long waiting times.
+> - The **Gantt Chart** explicitly shows which process is running and size of the dynamically scaled time-quantum allocated!
